@@ -263,4 +263,4 @@ For questions or issues, please create an issue in the repository or contact the
 
 ---
 
-**Built with ❤️ using Python, OpenCV, and face_recognition library**
+**Built using Python, OpenCV, and face_recognition library**
