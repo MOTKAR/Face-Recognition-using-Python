@@ -220,10 +220,26 @@ See [requirements.txt](requirements.txt) for complete list:
 - Single webcam input in current version
 - Requires manual setup of reference images
 
-## Author
+## Authors
+
+**Swapnil Motkar**  
+MIT WORLD PEACE UNIVERSITY  
+📧 Email: motkarswapnil@gmail.com 
+
+**Om Patni**
+MIT WORLD PEACE UNIVERSITY
+📧 Email: ompatni1908@gmail.com
+
+**Pranav Mode**
+MIT WORLD PEACE UNIVERSITY
+📧 Email: pranav16mode@gmail.com
+
+**Sakshi Naikwade**
+MIT WORLD PEACE UNIVERSITY
+📧 Email: sakshinaikwade18@gmail.com
 
 **Student Project**
-- Course: Computer Vision / Face Recognition
+- Course: Artificial Intelligence with applications
 - Institution: College Academics
 - Date: 2026
 
